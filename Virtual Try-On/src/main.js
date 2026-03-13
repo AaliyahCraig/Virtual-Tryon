@@ -166,6 +166,17 @@ gltf.scene.traverse((child) => {
 });
 loader.load('/Models/TRUEHolograph.glb', (gltf) => {
   scene.add(gltf.scene);
+//cleanup
+  const pink = sceneObj.getObjectByName("Pink_Sparkle");
+const blue = sceneObj.getObjectByName("Blue_Sparkle");
+const holo = sceneObj.getObjectByName("Holograph");
+if (pink) pink.parent.remove(pink);
+if (blue) blue.parent.remove(blue);
+if (holo) {
+  holo.position.set(0, 0, 0);
+  
+}
+
 })
 
 
