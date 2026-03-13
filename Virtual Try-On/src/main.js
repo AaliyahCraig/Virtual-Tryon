@@ -164,6 +164,9 @@ gltf.scene.traverse((child) => {
     }
   });
 });
+loader.load('/Models/TRUEHolograph.glb', (gltf) => {
+  scene.add(gltf.scene);
+})
 
 
 function animate() {
